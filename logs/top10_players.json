@@ -1,0 +1,52 @@
+{
+    "0": {
+        "name": "a",
+        "points": 36,
+        "log_file": "snake_20260108.json"
+    },
+    "1": {
+        "name": "a",
+        "points": 17,
+        "log_file": "snake_20260108212050.json"
+    },
+    "2": {
+        "name": "alexey",
+        "points": 9,
+        "log_file": "snake_20260108.json"
+    },
+    "3": {
+        "name": "alexey",
+        "points": 8,
+        "log_file": "snake_20260108212050.json"
+    },
+    "4": {
+        "name": "a",
+        "points": 4,
+        "log_file": "snake_20260108.json"
+    },
+    "5": {
+        "name": "f",
+        "points": 3,
+        "log_file": "snake_20260108212050.json"
+    },
+    "6": {
+        "name": "a",
+        "points": 2,
+        "log_file": "snake_20260108212050.json"
+    },
+    "7": {
+        "name": "s",
+        "points": 2,
+        "log_file": "snake_20260108212050.json"
+    },
+    "8": {
+        "name": "d",
+        "points": 2,
+        "log_file": "snake_20260108212050.json"
+    },
+    "9": {
+        "name": "v",
+        "points": 2,
+        "log_file": "snake_20260108212050.json"
+    }
+}
